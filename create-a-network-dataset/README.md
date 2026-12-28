@@ -47,7 +47,7 @@ The nearest bridge to get across is Sonning Bridge in the east, which is a bit o
     **Install Plugin**.
 
 Open **Processing > Toolbox** and type `NetworkForge` in its search box.
-You should see four tools:
+You should see five tools:
 
 ![The NetworkForge tools in the Processing Toolbox](images/tutorial-qgis-01-toolbox.webp)
 
