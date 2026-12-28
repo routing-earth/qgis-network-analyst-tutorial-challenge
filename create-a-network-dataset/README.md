@@ -42,16 +42,8 @@ The nearest bridge to get across is Sonning Bridge in the east, which is a bit o
 
 ### NetworkForge
 
-1.  In QGIS, open **Plugins > Manage and Install Plugins > Settings**.
-2.  Tick **Show also Experimental Plugins**.
-3.  Under **Plugin Repositories** click **Add**, name it `NetworkForge`,
-    paste this URL and click **OK**:
-
-    ```
-    https://github.com/Yibbzz/networkforge-qgis/releases/latest/download/plugins.xml
-    ```
-
-4.  On the **All** tab, search for **NetworkForge** and click
+1.  In QGIS, open **Plugins > Manage and Install Plugins**.
+2.  On the **All** tab, search for **NetworkForge** and click
     **Install Plugin**.
 
 Open **Processing > Toolbox** and type `NetworkForge` in its search box.
@@ -59,8 +51,8 @@ You should see four tools:
 
 ![The NetworkForge tools in the Processing Toolbox](images/tutorial-qgis-01-toolbox.webp)
 
-The first time you run one of them, NetworkForge installs its engine
-into your QGIS profile which takes a couple of minutes and only happens on the first run.
+The first time you run one of them, NetworkForge shows you what it needs to
+download (its engine, about 600 MB). Click **Install** and give it a few minutes. This only happens on the first run.
 
 ### The Network Analyst plugin
 
